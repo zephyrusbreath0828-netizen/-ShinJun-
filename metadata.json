@@ -1,0 +1,6 @@
+{
+  "name": "神巡ログ (ShinJun Log)",
+  "description": "神社巡りの訪問ログを保存し、祀られている神様のストーリーや家系図、そして次の巡礼を促すおすすめ神社をパーソナライズして提示するアプリ。",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
